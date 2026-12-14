@@ -53,6 +53,17 @@ sudo ninja -C build uninstall
 xfce4-panel -r
 ```
 
+### If the panel is not running
+
+`xfce4-panel -r` only restarts a panel that is already running. If you get the
+error `The name org.xfce.Panel was not provided by any .service files`, the
+panel is not running. Accept the prompt to start it, if one appears, or start
+it yourself:
+
+```sh
+setsid -f xfce4-panel >/dev/null 2>&1
+```
+
 ## Adding the button
 
 Right-click the panel → **Panel → Add New Items…** → **Hide Cursor**.
