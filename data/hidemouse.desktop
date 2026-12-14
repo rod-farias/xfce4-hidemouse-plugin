@@ -1,0 +1,12 @@
+[Xfce Panel]
+Type=X-XFCE-PanelPlugin
+Encoding=UTF-8
+Name=Hide Cursor
+Name[es]=Ocultar cursor
+Comment=Hide and show the mouse cursor with a click, a tap or a keyboard shortcut
+Comment[es]=Oculta y muestra el cursor del mouse con un clic, un toque o un atajo de teclado
+Icon=hidemouse-visible-symbolic
+X-XFCE-Module=hidemouse
+X-XFCE-Internal=true
+X-XFCE-Unique=true
+X-XFCE-API=2.0

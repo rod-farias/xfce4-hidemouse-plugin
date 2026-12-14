@@ -1,0 +1,10 @@
+#!/bin/sh
+# SPDX-License-Identifier: GPL-2.0-or-later
+# Toggle (or hide/show) the cursor through the "Hide Cursor" panel plugin.
+# Usage: hidemouse-toggle [toggle|hide|show]
+action="${1:-toggle}"
+case "$action" in
+  toggle|hide|show) ;;
+  *) echo "Usage: $0 [toggle|hide|show]" >&2; exit 2 ;;
+esac
+exec xfce4-panel --plugin-event="hidemouse:$action:bool:true"
